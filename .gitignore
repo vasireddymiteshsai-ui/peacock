@@ -3,6 +3,7 @@ node_modules/
 *.log
 .DS_Store
 mock_db.json
+mock_pg_db.json
 tsconfig.tsbuildinfo
 
 # Old nested project (kept locally, not needed on GitHub)
